@@ -16,5 +16,4 @@ To help simplify an AI lifecycle management, AutoAI automates:
 
 In This I used AutoAI available within IBM Watson and it  train this model on  8 different pipelines and the results are below 
 
-:![Results](https://drive.google.com/file/d/1uXw4O6fcU5kgfUhOVl_0_5ZOl37WrWsF/view?usp=drivesdk)
-
+![Results](https://drive.google.com/file/d/1uXw4O6fcU5kgfUhOVl_0_5ZOl37WrWsF/view?usp=drivesdk)
